@@ -17,10 +17,10 @@
 
 ## 🛠️ Tech Stack
 
-* **Frontend:** React, TypeScript
+* **Frontend:** Built a dynamic, fully responsive user interface using React, TypeScript Implemented TanStack  
+* **Backtend:** Integrated Supabase for PostgreSQL dat
 * **Build Tool:** Vite
-* **State & Localization:** React Context API (`i18n.tsx`)
-* **Styling:** CSS / Tailwind CSS *(adjust based on your exact setup)*
+* **Styling:** CSS / Tailwind CSS with shadcn/ui for accessible UI components.
 
 ---
 
